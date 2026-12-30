@@ -34,6 +34,12 @@ Outside of code, I'm into **photography and videography**, especially visual sto
 
 ---
 
+## 🌱 Open Source
+
+- [tokenshore/grite #62](https://github.com/tokenshore/grite/pull/62): tests in Rust that check every example command in the AGENTS.md template and skill file still parses with the CLI
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
